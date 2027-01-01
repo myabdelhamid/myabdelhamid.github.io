@@ -58,6 +58,13 @@ export const siteConfig = {
       skills: ["FastAPI", "Google Gemini", "Google Cloud", "pytest"],
     },
     {
+      name: "ApplyNow AI - Job-Application Agent",
+      description:
+        "Live solo build: paste a job posting and get a fit score, a one-page tailored CV, a cover letter and interview prep. 13 n8n workflows plan the work, research the company and ask about what the CV leaves out. Every matched requirement is backed by an exact quote from the CV, checked in code.",
+      link: "/projects/applynow-ai",
+      skills: ["n8n", "AI Agents", "Google Gemini", "PostgreSQL", "Docker", "Google Cloud"],
+    },
+    {
       name: "Agentic HybridRAG Knowledge Engine",
       description:
         "Production-grade Retrieval-Augmented Generation system combining vector search, knowledge graphs, and intelligent agentic reasoning with local LLMs",
